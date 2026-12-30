@@ -1,0 +1,16 @@
+GET /health -> 200
+GET /v1/plans?limit=2 -> 200
+GET /v1/plans?status=ready -> 200
+POST /v1/plans -> 201
+GET /v1/plans/4 -> 200
+PUT /v1/plans/4 -> 200
+PUT /v1/plans/4 -> 409
+GET /v1/plans/4 -> 200
+GET /v1/plans/999 -> 404
+GET /v1/plans?limit=51 -> 400
+POST /v1/plans -> 400
+POST /v1/plans -> 415
+POST /v1/plans -> 413
+GET /v1/plans -> 200
+Loopback HTTP smoke: 14/14 requests matched expected status and state assertions.
+Smoke server stopped; no listener remained on the temporary port.
